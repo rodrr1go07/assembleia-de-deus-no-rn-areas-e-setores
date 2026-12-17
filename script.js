@@ -330,6 +330,103 @@ const dados = [
     ]
   },
 
+
+  {
+    area: "Área 5",
+    setores: [
+      {
+        nome: "Setor 3",
+        congregacoes: [
+          { nome: "Solidade II", polo: true },
+          { nome: "Betsaida" },
+          { nome: "El-Shadday" },
+          { nome: "Gilgal" },
+          { nome: "Monte Sinai" },
+          { nome: "Porta Formosa" }
+        ]
+      },
+      {
+        nome: "Setor 11",
+        congregacoes: [
+          { nome: "Gramoré", polo: true },
+          { nome: "Dom Pedro I" },
+          { nome: "Gramoré II" },
+          { nome: "Lagoa Azul" },
+          { nome: "Porta da Esperança" }
+        ]
+      },
+      {
+        nome: "Setor 13",
+        congregacoes: [
+          { nome: "Alvorada", polo: true },
+          { nome: "Brilho Celeste" },
+          { nome: "Estrela da Manhã" },
+          { nome: "Niterói" },
+          { nome: "Potengi" },
+          { nome: "Rio Jordão" }
+        ]
+      },
+      {
+        nome: "Setor 14",
+        congregacoes: [
+          { nome: "Nova Natal", polo: true },
+          { nome: "Efraim" },
+          { nome: "Ponte das Águas Vivas" },
+          { nome: "Fonte de Luz" },
+          { nome: "Jardim das Oliveiras" },
+          { nome: "Monte das Oliveiras" },
+          { nome: "Nova Natal II" },
+          { nome: "Vale de Aijalom" }
+        ]
+      },
+      {
+        nome: "Setor 18",
+        congregacoes: [
+          { nome: "Redinha", polo: true },
+          { nome: "Jardim das Flores" },
+          { nome: "Jerameel" },
+          { nome: "Nova Redinha" },
+          { nome: "Redinha Nova" },
+          { nome: "Vida Abundante" },
+          { nome: "Vila Verde" },
+          { nome: "Vilage das Dunas" }
+        ]
+      },
+      {
+        nome: "Setor 19",
+        congregacoes: [
+          { nome: "Conj. Santarém", polo: true },
+          { nome: "Efrata" },
+          { nome: "Hesmom" },
+          { nome: "Nova República" },
+          { nome: "Parque Floresta" }
+        ]
+      },
+      {
+        nome: "Setor 35",
+        congregacoes: [
+          { nome: "Pajussara Sítio", polo: true },
+          { nome: "Alto das Dunas" },
+          { nome: "Brasil Novo" },
+          { nome: "Fonte de Bênção" },
+          { nome: "Jardim das Nogueiras" },
+          { nome: "Parque das Dunas" },
+          { nome: "Rio Doce" }
+        ]
+      },
+      {
+        nome: "Setor 42",
+        congregacoes: [
+          { nome: "Pajussara I", polo: true },
+          { nome: "Getsêmani" },
+          { nome: "Lot. Novo Horizonte" },
+          { nome: "Monte Santo" },
+          { nome: "Vale do Horizonte" }
+        ]
+      }
+    ]
+  },
+
   {
     area: "Área 6",
     setores: [
